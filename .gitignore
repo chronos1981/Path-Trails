@@ -5,7 +5,7 @@ build/
 out/
 classes/
 *.jar
-/run/
+run/
 # eclipse
 
 *.launch
