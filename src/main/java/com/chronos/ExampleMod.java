@@ -1,4 +1,4 @@
-package com.example;
+package com.chronos;
 
 import net.fabricmc.api.ModInitializer;
 
